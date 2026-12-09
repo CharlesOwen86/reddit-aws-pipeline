@@ -1,0 +1,5 @@
+id,title,score,num_comments,author,created_utc,url,over_18,edited,spoiler,stickied
+abc123,How do you model slowly changing dimensions,42,12,data_person,1698000000,https://www.reddit.com/r/dataengineering/comments/abc123,False,false,False,False
+def456,Airflow vs Prefect in 2024,18,5,pipeline_cat,1698086400,https://www.reddit.com/r/dataengineering/comments/def456,False,true,True,False
+ghi789,Show off your Glue jobs,7,3,spark_fox,1698172800,https://www.reddit.com/r/dataengineering/comments/ghi789,False,false,False,True
+jkl012,Deleted author example,1,0,,1698259200,https://www.reddit.com/r/dataengineering/comments/jkl012,True,1700000000.0,False,False

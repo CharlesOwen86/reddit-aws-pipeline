@@ -1,0 +1,32 @@
+[project]
+name = "reddit-aws-data-pipeline"
+version = "1.0.0"
+description = "End-to-end Reddit data pipeline on Airflow, S3, Glue, Athena, and Redshift"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-q"
+filterwarnings = [
+  "ignore::DeprecationWarning",
+]
+
+[tool.ruff]
+target-version = "py311"
+line-length = 110
+src = ["etls", "pipelines", "utils", "glue", "lambda", "dags", "tests"]
+exclude = [".venv", "logs", "data", "terraform/.terraform"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+ignore = ["E501"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["etls", "pipelines", "utils", "glue"]
+
+[tool.ruff.lint.per-file-ignores]
+"dags/*.py" = ["E402", "I001"]
+"glue/reddit_transform.py" = ["F401"]

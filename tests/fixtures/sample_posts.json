@@ -1,0 +1,54 @@
+[
+  {
+    "id": "abc123",
+    "title": "How do you model slowly changing dimensions",
+    "score": 42,
+    "num_comments": 12,
+    "author": "data_person",
+    "created_utc": 1698000000,
+    "url": "https://www.reddit.com/r/dataengineering/comments/abc123",
+    "over_18": false,
+    "edited": false,
+    "spoiler": false,
+    "stickied": false
+  },
+  {
+    "id": "def456",
+    "title": "Airflow vs Prefect in 2024",
+    "score": 18,
+    "num_comments": 5,
+    "author": "pipeline_cat",
+    "created_utc": 1698086400,
+    "url": "https://www.reddit.com/r/dataengineering/comments/def456",
+    "over_18": false,
+    "edited": true,
+    "spoiler": true,
+    "stickied": false
+  },
+  {
+    "id": "ghi789",
+    "title": "Show off your Glue jobs",
+    "score": 7,
+    "num_comments": 3,
+    "author": "spark_fox",
+    "created_utc": 1698172800,
+    "url": "https://www.reddit.com/r/dataengineering/comments/ghi789",
+    "over_18": false,
+    "edited": false,
+    "spoiler": false,
+    "stickied": true
+  },
+  {
+    "id": "jkl012",
+    "title": "Deleted author example",
+    "score": 1,
+    "num_comments": 0,
+    "author": null,
+    "created_utc": 1698259200,
+    "url": "https://www.reddit.com/r/dataengineering/comments/jkl012",
+    "over_18": true,
+    "edited": 1700000000.0,
+    "spoiler": false,
+    "stickied": false
+  }
+]

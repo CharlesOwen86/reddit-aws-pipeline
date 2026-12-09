@@ -1,0 +1,41 @@
+; Copy to config/config.ini and fill in real values.
+;   cp config/config.ini.example config/config.ini
+; Do not commit config.ini. Environment variables override these keys.
+
+[reddit]
+client_id = YOUR_REDDIT_CLIENT_ID
+client_secret = YOUR_REDDIT_CLIENT_SECRET
+user_agent = reddit-aws-pipeline/1.0 by YOUR_USERNAME
+username = YOUR_REDDIT_USERNAME
+password = YOUR_REDDIT_PASSWORD
+subreddit = dataengineering
+post_limit = 50
+listing = hot
+
+[aws]
+region = us-east-1
+access_key_id = YOUR_AWS_ACCESS_KEY_ID
+secret_access_key = YOUR_AWS_SECRET_ACCESS_KEY
+session_token =
+s3_bucket = your-reddit-pipeline-bucket
+s3_raw_prefix = raw/
+s3_transformed_prefix = transformed/
+athena_database = reddit_catalog
+athena_output = s3://your-reddit-pipeline-bucket/athena-results/
+glue_job_name = reddit-ess-transform
+glue_crawler_name = reddit-transformed-crawler
+glue_database = reddit_catalog
+
+[redshift]
+workgroup = reddit-pipeline-wg
+database = analytics
+host =
+port = 5439
+user =
+password =
+iam_role_arn = arn:aws:iam::123456789012:role/reddit-pipeline-redshift
+table = reddit_posts
+
+[paths]
+input_dir = data/input
+output_dir = data/output

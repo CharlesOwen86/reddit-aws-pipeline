@@ -1,0 +1,16 @@
+.git
+.github
+.venv
+venv
+__pycache__
+.pytest_cache
+.ruff_cache
+.terraform
+*.tfstate
+logs
+.env
+config/config.ini
+htmlcov
+.coverage
+*.md
+LICENSE

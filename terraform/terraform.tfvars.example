@@ -1,0 +1,29 @@
+# Copy to terraform.tfvars (gitignored) and fill in account-specific values.
+#   cp terraform/terraform.tfvars.example terraform/terraform.tfvars
+
+aws_region   = "us-east-1"
+project_name = "reddit-pipeline"
+environment  = "dev"
+
+# Leave empty to let Terraform generate a unique bucket name.
+bucket_name = ""
+
+glue_database     = "reddit_catalog"
+glue_job_name     = "reddit-ess-transform"
+glue_crawler_name = "reddit-transformed-crawler"
+
+enable_event_driven = true
+enable_redshift     = false
+enable_mwaa         = false
+
+# Required when enable_redshift or enable_mwaa is true.
+vpc_id     = "vpc-xxxxxxxx"
+subnet_ids = ["subnet-aaa", "subnet-bbb"]
+
+# Two private subnets when enable_mwaa is true.
+mwaa_subnet_ids = ["subnet-private-a", "subnet-private-b"]
+
+redshift_database       = "analytics"
+redshift_admin_username = "redditadmin"
+# redshift_admin_password = "set-in-tfvars-or-TF_VAR_redshift_admin_password"
+redshift_base_capacity  = 8
